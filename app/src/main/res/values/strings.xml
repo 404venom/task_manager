@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application -->
+    <string name="app_name">Gestionnaire de Tâches</string>
+    <string name="app_tagline">Welcome back!</string>
+    <string name="app_subtitle">Enterprise Login Portal</string>
+    <string name="copyright">© 2024 Your App. All rights reserved.</string>
+
+    <!-- Login Screen -->
+    <string name="login">Connexion</string>
+    <string name="sign_in">Se connecter</string>
+    <string name="username">Nom d\'utilisateur</string>
+    <string name="password">Mot de passe</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="login_empty_fields">Les champs sont vides</string>
+    <string name="login_error">Erreur d\'authentification</string>
+    <string name="terms_privacy">Terms of Service • Privacy Policy</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard">Tableau de bord</string>
+    <string name="welcome">Bienvenue</string>
+    <string name="welcome_back">Bon retour</string>
+    <string name="my_statistics">Mes Statistiques</string>
+    <string name="quick_actions">Actions rapides</string>
+    <string name="view_my_assigned_tasks">Voir les tâches qui me sont assignées</string>
+    <string name="view_all_team_tasks">Voir toutes les tâches de l\'équipe</string>
+    <string name="quick_overview">Aperçu Rapide</string>
+    <string name="view_my_tasks">Voir Mes Tâches</string>
+    <string name="view_all_tasks">Voir Toutes les Tâches</string>
+    <string name="admin_dashboard">Tableau de Bord Admin</string>
+    <string name="admin_actions">Actions Administrateur</string>
+
+    <!-- Tasks -->
+    <string name="tasks">Tâches</string>
+    <string name="all_tasks">Toutes les tâches</string>
+    <string name="my_tasks">Mes tâches</string>
+    <string name="create_task">Créer une tâche</string>
+    <string name="task_title">Titre de la tâche</string>
+    <string name="task_description">Description</string>
+    <string name="no_description">Aucune description disponible</string>
+    <string name="task_details">Détails de la tâche</string>
+    <string name="assign_to">Assigner à</string>
+    <string name="assigned_to">assigné à</string>
+    <string name="created_by">Créée par</string>
+    <string name="created_date">Date de création</string>
+    <string name="due_date">Date d\'échéance</string>
+    <string name="completed_date">Date complète</string>
+    <string name="no_tasks">Aucune tâche</string>
+    <string name="overdue_tasks">Tâches échéancées</string>
+
+    <!-- Task Status -->
+    <string name="status">Statut</string>
+    <string name="status_pending">en attente</string>
+    <string name="status_in_progress">en cours</string>
+    <string name="status_completed">terminé</string>
+    <string name="status_cancelled">annulé</string>
+
+    <!-- Task Priority -->
+    <string name="priority">Priorité</string>
+    <string name="priority_low">minimale</string>
+    <string name="priority_medium">moyenne</string>
+    <string name="priority_high">élevée</string>
+    <string name="priority_urgent">urgente</string>
+
+    <!-- Task Actions -->
+    <string name="start_task">Commencer la tâche</string>
+    <string name="complete_task">Terminer la tâche</string>
+    <string name="cancel_task">Annuler la tâche</string>
+    <string name="edit_task">modifier</string>
+    <string name="delete_task">Supprimer la tâche</string>
+
+    <!-- Task Messages -->
+    <string name="task_created_success">Tâche créée avec succès</string>
+    <string name="task_updated_success">Tâche modifiée avec succès</string>
+    <string name="task_completed">Tâche terminée avec succès</string>
+    <string name="task_cancelled">Tâche annulée avec succès</string>
+    <string name="task_started">Tâche démarrée avec succès</string>
+    <string name="task_deleted">Tâche supprimée avec succès</string>
+    <string name="task_error">Erreur de tâche</string>
+    <string name="error_loading_task">Erreur lors du chargement de la tâche</string>
+    <string name="error_updating_task">Erreur lors de la mise à jour de la tâche</string>
+    <string name="error_deleting_task">Erreur lors de la suppression de la tâche</string>
+
+    <!-- Task Confirmation Dialogs -->
+    <string name="confirm_delete_task">Êtes-vous sûr de vouloir supprimer cette tâche ? Cette action ne peut pas être annulée.</string>
+    <string name="confirm_complete_task">Êtes-vous sûr de vouloir marquer cette tâche comme terminée ?</string>
+    <string name="confirm_cancel_task">Êtes-vous sûr de vouloir annuler cette tâche ?</string>
+
+    <!-- Profile -->
+    <string name="profile">profile</string>
+    <string name="my_profile">Mon Profil</string>
+    <string name="profile_information">Informations du Profil</string>
+    <string name="edit_profile">Modifier le Profil</string>
+    <string name="full_name">Nom Complet</string>
+    <string name="email">Email</string>
+    <string name="user_type">Type d\'utilisateur</string>
+    <string name="admin">Administrateur</string>
+    <string name="unknown">Inconnu</string>
+    <string name="save_changes">Enregistrer les Modifications</string>
+    <string name="profile_updated_successfully">Profil mis à jour avec succès</string>
+
+    <!-- Password Management -->
+    <string name="change_password">Changer le Mot de Passe</string>
+    <string name="account_security">Sécurité du Compte</string>
+    <string name="current_password">Mot de Passe Actuel</string>
+    <string name="new_password">Nouveau Mot de Passe</string>
+    <string name="confirm_new_password">Confirmer le Nouveau Mot de Passe</string>
+    <string name="password_change_info">Pour changer votre mot de passe, veuillez saisir votre mot de passe actuel puis choisir un nouveau mot de passe sécurisé.</string>
+    <string name="password_helper">Minimum 6 caractères</string>
+    <string name="password_changed_successfully">Mot de passe changé avec succès</string>
+    <string name="security_info_message">Type de compte: %1$s\nID utilisateur: %2$s\n\nVotre compte est protégé. Changez régulièrement votre mot de passe et ne le partagez jamais.</string>
+
+    <!-- Settings -->
+    <string name="settings">paramètres</string>
+
+    <!-- General Settings -->
+    <string name="general_settings">Paramètres Généraux</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_desc">Recevoir des notifications pour les tâches</string>
+    <string name="dark_mode">Mode Sombre</string>
+    <string name="dark_mode_desc">Activer le thème sombre</string>
+    <string name="auto_refresh">Actualisation Automatique</string>
+    <string name="auto_refresh_desc">Actualiser automatiquement les données</string>
+    <string name="sound">Son</string>
+    <string name="sound_desc">Activer les effets sonores</string>
+
+    <!-- Preferences -->
+    <string name="preferences">Préférences</string>
+    <string name="language">Langue</string>
+    <string name="select_language">Sélectionner la Langue</string>
+    <string name="french">Français</string>
+    <string name="arabic">Arabe</string>
+
+    <!-- Information -->
+    <string name="information">Informations</string>
+    <string name="about">À Propos</string>
+    <string name="about_app">À Propos de l\'Application</string>
+    <string name="about_message">Application de Gestion de Tâches\n\nVersion: 1.0.0\nDéveloppé par: Wissal\n\nCette application permet de gérer efficacement vos tâches quotidiennes avec une interface moderne et intuitive.</string>
+    <string name="privacy_policy">Politique de Confidentialité</string>
+    <string name="privacy_message">Nous respectons votre vie privée.\n\nTous vos données sont stockées localement sur votre appareil en format XML. Aucune donnée n\'est envoyée à des serveurs externes.\n\nVos informations personnelles ne sont jamais partagées avec des tiers.</string>
+    <string name="help_support">Aide et Support</string>
+    <string name="help_message">Besoin d\'aide?\n\n• Consultez le manuel d\'utilisation dans l\'application\n• Contactez notre équipe de support\n• Visitez notre site web pour plus d\'informations\n\nNous sommes là pour vous aider!</string>
+    <string name="contact_support">Contacter le Support</string>
+    <string name="contact_support_message">Pour contacter le support:\nEmail: support@taskmanagement.com\nTéléphone: +212 XXX XXX XXX</string>
+
+    <!-- Danger Zone -->
+    <string name="danger_zone">Zone Dangereuse</string>
+    <string name="clear_cache">Vider le Cache</string>
+    <string name="clear_cache_message">Êtes-vous sûr de vouloir vider le cache? Cela supprimera les fichiers temporaires mais ne supprimera pas vos données.</string>
+    <string name="delete_account">Supprimer le Compte</string>
+    <string name="delete_account_warning">⚠️ ATTENTION ⚠️\n\nLa suppression de votre compte est IRRÉVERSIBLE.\n\nToutes vos données seront définitivement perdues:\n• Informations de profil\n• Tâches créées\n• Historique\n\nÊtes-vous sûr de vouloir continuer?</string>
+    <string name="confirm_delete">Confirmer la Suppression</string>
+    <string name="confirm_delete_message">Dernière confirmation.\n\nVeuillez confirmer que vous comprenez que cette action ne peut pas être annulée.</string>
+
+    <!-- Statistics -->
+    <string name="statistics">Statistiques</string>
+    <string name="total_tasks">Total des tâches</string>
+    <string name="pending_tasks">Tâches en attente</string>
+    <string name="in_progress_tasks">Tâches en cours</string>
+    <string name="completed_tasks">Tâches terminées</string>
+    <string name="total_users">Total des utilisateurs</string>
+    <string name="total_employees">Total des employés</string>
+    <string name="statistics_updated">Statistiques mises à jour</string>
+    <string name="task_statistics">Statistiques des Tâches</string>
+    <string name="user_statistics">Statistiques des Utilisateurs</string>
+    <string name="task_distribution">Distribution des tâches</string>
+
+    <!-- Employees/Users Management -->
+    <string name="users">Utilisateurs</string>
+    <string name="manage_users">Gérer les Utilisateurs</string>
+    <string name="manage_employees">Gérer les Employés</string>
+    <string name="add_employee">Ajouter un Employé</string>
+    <string name="edit_employee">Modifier l\'Employé</string>
+    <string name="delete_employee">Supprimer l\'Employé</string>
+    <string name="search_employees">Rechercher un employé...</string>
+    <string name="no_employees_found">Aucun employé trouvé</string>
+    <string name="edit_employee_note">Note: Le nom d\'utilisateur ne peut pas être modifié</string>
+    <string name="delete_employee_confirmation">Voulez-vous vraiment supprimer %1$s?</string>
+
+    <!-- Common Actions -->
+    <string name="logout">Déconnexion</string>
+    <string name="refresh">actualiser</string>
+    <string name="create">Créer</string>
+    <string name="update">modifier</string>
+    <string name="delete">Supprimer</string>
+    <string name="clear">Vider</string>
+    <string name="change">Modifier</string>
+    <string name="edit">modifier</string>
+    <string name="sort">Trier</string>
+    <string name="filter">Filtrer</string>
+    <string name="select_user">Sélectionner utilisateur</string>
+    <string name="select_date">Sélectionner date</string>
+    <string name="add">Ajouter</string>
+    <string name="save">Enregistrer</string>
+
+    <!-- Common Dialog Buttons -->
+    <string name="yes">oui</string>
+    <string name="no">Non</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Annuler</string>
+    <string name="discard">Abandonner</string>
+    <string name="keep_editing">Continuer l\'Édition</string>
+    <string name="yes_delete">Oui, Supprimer</string>
+
+    <!-- Validation & Errors -->
+    <string name="field_required">Champ obligatoire</string>
+    <string name="error_session_expired">Session expirée. Veuillez vous reconnecter.</string>
+    <string name="error_update_failed">Échec de la mise à jour. Veuillez réessayer.</string>
+    <string name="error_password_change_failed">Échec du changement de mot de passe</string>
+    <string name="error_name_required">Le nom complet est requis</string>
+    <string name="error_name_too_short">Le nom doit contenir au moins 3 caractères</string>
+    <string name="error_email_required">L\'email est requis</string>
+    <string name="error_email_invalid">Format d\'email invalide</string>
+    <string name="error_email_exists">Cet email est déjà utilisé par un autre compte</string>
+    <string name="error_username_required">Le nom d\'utilisateur est requis</string>
+    <string name="error_username_exists">Ce nom d\'utilisateur existe déjà</string>
+    <string name="error_password_required">Le mot de passe est requis</string>
+    <string name="error_password_incorrect">Mot de passe actuel incorrect</string>
+    <string name="error_password_length">Le mot de passe doit contenir au moins 6 caractères</string>
+    <string name="error_password_mismatch">Les mots de passe ne correspondent pas</string>
+    <string name="error_password_same">Le nouveau mot de passe doit être différent de l\'ancien</string>
+
+    <!-- Confirmation Dialogs -->
+    <string name="confirm_logout">voulez-vous vous déconnecter ?</string>
+    <string name="unsaved_changes">Modifications Non Enregistrées</string>
+    <string name="unsaved_changes_message">Vous avez des modifications non enregistrées. Voulez-vous les abandonner?</string>
+
+    <!-- Success Messages -->
+    <string name="cache_cleared">Cache vidé avec succès</string>
+    <string name="account_deleted">Compte supprimé avec succès</string>
+    <string name="employee_added_success">Employé ajouté avec succès</string>
+    <string name="employee_updated_success">Employé mis à jour avec succès</string>
+    <string name="employee_deleted_success">Employé supprimé avec succès</string>
+
+    <!-- Error Messages -->
+    <string name="cache_clear_failed">Échec du vidage du cache</string>
+    <string name="account_delete_failed">Échec de la suppression du compte</string>
+    <string name="employee_added_error">Erreur lors de l\'ajout de l\'employé</string>
+    <string name="employee_updated_error">Erreur lors de la mise à jour</string>
+    <string name="employee_deleted_error">Erreur lors de la suppression</string>
+
+    <!-- Toast Messages -->
+    <string name="notifications_enabled">Notifications activées</string>
+    <string name="notifications_disabled">Notifications désactivées</string>
+    <string name="dark_mode_applied">Mode sombre appliqué</string>
+    <string name="auto_refresh_enabled">Actualisation automatique activée</string>
+    <string name="auto_refresh_disabled">Actualisation automatique désactivée</string>
+    <string name="sound_enabled">Son activé</string>
+    <string name="sound_disabled">Son désactivé</string>
+    <string name="language_changed">Langue changée</string>
+    <string name="employees">Employees</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
